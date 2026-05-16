@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# PyInstaller / build outputs
+build/
+dist/
+_internal/
+*.spec.lock
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Build artifacts — live as Release assets, not in source repo
+releases/
+*.zip
+*.exe
+*.msi
+*.rar
+
+# Vendored binaries / sensitive content (defensive)
+vendor/
+samples/
+reserach/
+research/
+SDJ-2026-TRACKER/
+
